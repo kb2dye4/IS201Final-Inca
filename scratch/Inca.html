@@ -1,0 +1,173 @@
+<!--
+Kolton Brown
+Section # IS 201 Online
+December 2026
+From-scratch page: The History of the Inca Empire
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Inca Empire</title>
+    <!-- Custom CSS 2 (written from scratch) -->
+    <link rel="stylesheet" href="scratch.css">
+</head>
+<body>
+
+    <!-- DIV 1: Header -->
+    <div class="header" id="top">
+        <h1>Tawantinsuyu</h1>
+        <p class="tagline">The Rise and Fall of the Inca Empire</p>
+        <div class="topnav">
+            <a href="../index.html">Home</a> |
+            <a href="../resume.html">Resume</a> |
+            <a href="#">Inca History</a> |
+            <a href="../app/quipu.html">Play the Quipu Game</a>
+        </div>
+    </div>
+
+    <!-- DIV 2: Wrapper that holds the side menu and main content -->
+    <div class="wrapper">
+
+        <!-- DIV 3: Left menu with on-page anchors -->
+        <div class="sidemenu">
+            <h3>On This Page</h3>
+            <a href="#origins">Origins</a>
+            <a href="#rulers">The Sapa Incas</a>
+            <a href="#achievements">Achievements</a>
+            <a href="#video">Video</a>
+            <a href="#data">Data</a>
+            <a href="#fall">The Fall</a>
+            <a href="../app/quipu.html" class="applink">Quipu Game &rarr;</a>
+        </div>
+
+        <!-- DIV 4: Main content -->
+        <div class="maincontent">
+
+            <div class="section" id="origins">
+                <h2>Origins in Cusco</h2>
+                <img src="/Users/koltonbrown/Desktop/IS 201 Web Final/Images/Machu picchu about the river.webp" class="feature-img" alt="Machu Picchu above the Urubamba River valley">
+                <p class="caption">Machu Picchu, built in the 1400s as a royal estate.</p>
+                <p>
+                    The Inca began as a small group in the Cusco Valley of the Peruvian Andes around the
+                    early 1200s. According to their own legend, the first ruler, <span class="highlight">Manco Capac</span>,
+                    was a son of the sun god Inti and founded Cusco where a golden staff sank into the ground.
+                </p>
+                <p>
+                    For about two centuries the Inca were one small kingdom among many. That changed in 1438,
+                    when a prince named Cusi Yupanqui defended Cusco from the Chanka people, took the
+                    name <span class="highlight">Pachacuti</span> ("he who shakes the earth") and began turning
+                    the kingdom into an empire.
+                </p>
+            </div>
+
+            <div class="section" id="rulers">
+                <h2>The Sapa Incas (Emperors)</h2>
+                <p>The empire grew from one valley to the largest state in the Americas in under 100 years:</p>
+                <!-- Ordered list with unordered lists nested inside -->
+                <ol class="rulers">
+                    <li><span class="ruler">Pachacuti</span> (1438&ndash;1471)
+                        <ul>
+                            <li>Defeated the Chanka and rebuilt Cusco</li>
+                            <li>Ordered the construction of Machu Picchu</li>
+                            <li>Organized the empire into four regions (suyus)</li>
+                        </ul>
+                    </li>
+                    <li><span class="ruler">Topa Inca Yupanqui</span> (1471&ndash;1493)
+                        <ul>
+                            <li>Conquered the Chimú kingdom on the northern coast</li>
+                            <li>Pushed the border south into modern Chile</li>
+                        </ul>
+                    </li>
+                    <li><span class="ruler">Huayna Capac</span> (1493&ndash;1527)
+                        <ul>
+                            <li>Expanded north into modern Ecuador and Colombia</li>
+                            <li>Died of a disease, likely smallpox, brought by Europeans</li>
+                        </ul>
+                    </li>
+                    <li><span class="ruler">Huáscar &amp; Atahualpa</span> (1527&ndash;1532)
+                        <ul>
+                            <li>Two brothers fought a civil war for the throne</li>
+                            <li>Atahualpa won just as the Spanish arrived</li>
+                        </ul>
+                    </li>
+                </ol>
+            </div>
+
+            <div class="section" id="achievements">
+                <h2>Achievements of the Empire</h2>
+                <div class="cards">
+                    <div class="card">
+                        <h4>The Road System</h4>
+                        <p>The Qhapaq Ñan stretched about 40,000 km (25,000 miles) through mountains, deserts and jungle.</p>
+                    </div>
+                    <div class="card">
+                        <h4>Chasqui Runners</h4>
+                        <p>Relay runners passed messages from station to station and could cover about 240 km in a day.</p>
+                    </div>
+                    <div class="card">
+                        <h4>Quipu</h4>
+                        <p>With no written language, the Inca kept records with knotted cords called quipus.</p>
+                    </div>
+                    <div class="card">
+                        <h4>Terraced Farming</h4>
+                        <p>Stepped terraces turned steep mountainsides into farmland for potatoes and maize.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section" id="video">
+                <h2>Watch: The Inca Empire</h2>
+                <p>This episode of Extra History covers the disease that swept through the empire before the Spanish conquest.</p>
+                <div class="video-box">
+                    <iframe src="https://www.youtube.com/watch?v=DaVQA6cUQ9Q"
+                        title="The Inca Empire - Andean Apocalypse - Extra History"
+                        frameborder="0"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                        allowfullscreen></iframe>
+                </div>
+            </div>
+
+            <div class="section" id="data">
+                <h2>Explore the Data</h2>
+                <p>An interactive Tableau visualization. Hover, click and filter to explore.</p>
+                <div class="tableau-box">
+                    <!-- TABLEAU: replace the src URL below with the link to the viz you choose on Tableau Public -->
+                    <script type="module" src="https://public.tableau.com/views/IncaPopulationByNumber/Sheet2?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link"></script>
+                    <tableau-viz id="tableauViz"
+                        src="https://public.tableau.com/views/IncaPopulationByNumber/Sheet2?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link"
+                        width="100%" height="600" toolbar="bottom" hide-tabs>
+                    </tableau-viz>
+                </div>
+            </div>
+
+            <div class="section" id="fall">
+                <h2>The Fall of the Empire</h2>
+                <p>
+                    In 1532 Francisco Pizarro arrived with fewer than 200 Spanish soldiers. The empire had already
+                    been weakened by smallpox and civil war. At Cajamarca, Pizarro captured Atahualpa, took a room
+                    full of gold and silver as ransom, and then executed him in 1533.
+                </p>
+                <p>
+                    Inca resistance continued from the mountain stronghold of Vilcabamba until 1572, when the
+                    last Sapa Inca, <span class="highlight">Túpac Amaru</span>, was captured and executed.
+                    Today about 8 to 10 million people still speak Quechua, the language of the Inca.
+                </p>
+                <a href="#top" class="backtop">&uarr; Back to Top</a>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- DIV 5: Footer -->
+    <div class="footer">
+        <a href="../index.html">Home</a> |
+        <a href="../resume.html">Resume</a> |
+        <a href="../app/quipu.html">Quipu Game</a>
+       
+    </div>
+
+</body>
+</html>
