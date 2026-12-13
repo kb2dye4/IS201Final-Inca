@@ -3,15 +3,15 @@
 /* Page background and default font */
 body {
     margin: 0;
-    background-color: #f4ead5;            /* custom background color (parchment) */
-    color: #3b2a1a;                       /* font color */
-    font-family: Georgia, "Times New Roman", serif;   /* font family */
+    background-color: #f4ead5;            
+    color: #3b2a1a;                       
+    font-family: Georgia, "Times New Roman", serif;   
     line-height: 1.6;
 }
 
 h1, h2, h3, h4 {
-    font-family: "Trebuchet MS", Arial, sans-serif;   /* second font family */
-    color: #8b3a1a;                                   /* terracotta headings */
+    font-family: "Trebuchet MS", Arial, sans-serif;   
+    color: #8b3a1a;                                   
 }
 
 /* ---------- Header ---------- */
@@ -161,7 +161,7 @@ h1, h2, h3, h4 {
     margin: 5px 0;
 }
 
-/* Responsive YouTube embed (16:9) */
+/* YouTube embed (16:9) */
 .video-box {
     position: relative;
     padding-bottom: 56.25%;
